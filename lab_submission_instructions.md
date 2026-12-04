@@ -34,11 +34,11 @@
 
 **Member 4**
 
-| **Details**                                                                                        | **Comment** |
-|:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Details**                                                                                        | **Comment**        |
+|:---------------------------------------------------------------------------------------------------|:-------------------|
+| **Student ID:**                                                                                    | 150237             |
+| **Name:**                                                                                          | Tedd Muunda Kisese |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | I implemented and evaluated Ridge Regression and Gradient Boosting models, performed hyperparameter tuning and feature group ablation, and conducted Diebold-Mariano tests against the naive forecast. I learnt how to evaluate machine learning models, assess the contribution of different predictors and use statistical tests to determine whether forecasting improvements are significant. I also learnt that more complex models do not necessarily produce better forecasts.                   |
 
 **Member 5**
 
