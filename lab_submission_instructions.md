@@ -56,14 +56,17 @@
 | **Name:**                                                                                          | Kimuruae Sururu Edwin                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | I built the Power BI report for our KO forecast. Page 1 shows the last 12 months of closing prices, the 63-trading-day forecast and the 10% to 90% range, with cards for the last close, the day-63 forecast and the range. Page 2 compares the naive forecast, ARIMA and gradient boosting in a line chart, a forecast table and an error-metrics table, with a card that counts how many models beat naive. I also wrote the verdict below and recorded the video. I learned that a model can look convincing on a chart and still not beat "tomorrow equals today", and that a lower RMSE only counts if the Diebold-Mariano test says the gap is not noise. I also learned to label dashboards so a manager can read them without help. |
 
- Written Verdict (KO, Coca-Cola) 
+## Written Verdict (KO, Coca-Cola)
 
-Does our model beat the naive forecast? No.
+**Does our model beat the naive forecast? No.**
+
 We tested the naive forecast ("tomorrow's price equals today's"), ARIMA(2,0,0), Ridge regression and gradient boosting with walk-forward validation. The one-day RMSE of the return forecast was 0.6793 for naive, 0.6810 for ARIMA, 0.6792 for Ridge and 0.6826 for gradient boosting. Ridge is the only model with a lower error than naive, but the gap is 0.0001. The Diebold-Mariano p-values against naive were 0.27 for ARIMA, 0.79 for Ridge and 0.061 for gradient boosting. None is below 0.05, so none of the models beats naive. The out-of-sample R2 is about zero for every model, and directional accuracy is about 51%, which is close to a coin flip. This is an honest negative result: KO's daily moves are mostly unpredictable noise, at least with the predictors we used.
-How much should the client trust the 63-trading-day forecast? Very little. The model's forecast for 4 February 2027 is $102.41, against a last close of $96.03 on 9 November 2026, with a 10% to 90% range of $91.65 to $106.16. But at every horizon we tested (1, 5, 21 and 63 days) the model's error was higher than naive's and its R2 was negative. The 10% to 90% range is also overconfident. It should contain about 80% of outcomes, but it contained 76%, 73%, 71% and only 59% at the four horizons, so the real uncertainty is wider than the shaded range. At 63 days the model gets the direction right 59% of the time, but KO rose over about 68% of 63-day windows, so always guessing "up" would have done better.
-Advice to the client: use the naive forecast of $96.03 as the central estimate, treat the range as a minimum width of uncertainty, and do not trade on this model.
-Data notes: the data covers 2 January 2015 to 9 November 2026 (2,981 trading days), and the forecast covers 63 trading days, from 10 November 2026 to 4 February 2027.
 
+**How much should the client trust the 63-trading-day forecast?** Very little. The model's forecast for 4 February 2027 is USD 102.41, against a last close of USD 96.03 on 9 November 2026, with a 10% to 90% range of USD 91.65 to USD 106.16. But at every horizon we tested (1, 5, 21 and 63 days) the model's error was higher than naive's and its R2 was negative. The 10% to 90% range is also overconfident. It should contain about 80% of outcomes, but it contained 76%, 73%, 71% and only 59% at the four horizons, so the real uncertainty is wider than the shaded range. At 63 days the model gets the direction right 59% of the time, but KO rose over about 68% of 63-day windows, so always guessing "up" would have done better.
+
+**Advice to the client:** Use the naive forecast of USD 96.03 as the central estimate, treat the range as a minimum width of uncertainty, and do not trade on this model.
+
+**Data notes:** the data covers 2 January 2015 to 9 November 2026 (2,981 trading days), and the forecast covers 63 trading days, from 10 November 2026 to 4 February 2027. The data was downloaded on 22/11/2026.
 ## Scenario
 
 Your client is a portfolio manager at a financial institution. The manager wants to know what the **closing price of one stock** is likely to do over the next trading day, the next week, the next month and the next quarter (63 business days). The manager has been disappointed before by forecasts that looked excellent on a chart and failed in practice, so the client has set one condition:
@@ -194,7 +197,7 @@ For all three tiers, submit the link to a short video (not more than 4 minutes) 
 
 | **Key**                | **Value** |
 |:-----------------------|:----------|
-| **Link to the video:** |           |
+| **Link to the video:** |https://drive.google.com/file/d/1qoKfOJDFxCWvUUtqv16ZHMnOpC7jnad_/view?usp=sharing           |
 
 ---
 
