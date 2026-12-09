@@ -12,9 +12,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                              |169819             |
+| **Name:**                                                                                       |Sumeiya Abass             |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I was responsible for Role 1 – Data Lead. I selected Coca-Cola (KO), downloaded and prepared its historical stock data, performed data quality checks, created candlestick charts, calculated daily log returns, and conducted ADF and KPSS stationarity tests. I learned how to prepare and analyse financial time-series data, assess data quality, interpret stock market trends, and use Python and GitHub for collaborative projects.|
 
 **Member 2**
 
